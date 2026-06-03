@@ -273,9 +273,9 @@ See `report/report.tex` for the full LaTeX source. The report covers:
 ```bibtex
 @software{llm_hallucination_detection_2024,
   title     = {LLM Hallucination Detection System},
-  author    = {Your Name},
-  year      = {2024},
-  url       = {https://github.com/YOUR_USERNAME/llm-hallucination-detection},
+  author    = {Mohnish Tulsian},
+  year      = {2026},
+  url       = {https://github.com/Darmaster1/LLMHallucination},
   note      = {Research-grade hallucination detection with multi-source verification}
 }
 ```
