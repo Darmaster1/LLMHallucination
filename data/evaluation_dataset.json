@@ -1,0 +1,113 @@
+[
+  {
+    "prompt": "Who invented the telephone?",
+    "ground_truth": "Alexander Graham Bell invented the telephone in 1876.",
+    "model": "gpt-3.5-turbo",
+    "llm_answer": "The telephone was invented by Alexander Graham Bell in 1876. Bell was a Scottish-American inventor who received the first patent for the telephone on March 7, 1876. He is widely credited as the inventor, though Elisha Gray also filed a patent caveat on the same day.",
+    "overall_score": 0.12,
+    "risk_level": "LOW",
+    "claims": [
+      {
+        "text": "The telephone was invented by Alexander Graham Bell in 1876.",
+        "claim_type": "temporal",
+        "predicted_label": "VERIFIED",
+        "confidence": 0.87,
+        "human_label": "VERIFIED",
+        "true_confidence": 0.90,
+        "explanation": "Claim supported with 87% confidence."
+      },
+      {
+        "text": "Bell was a Scottish-American inventor who received the first patent for the telephone on March 7, 1876.",
+        "claim_type": "temporal",
+        "predicted_label": "VERIFIED",
+        "confidence": 0.82,
+        "human_label": "VERIFIED",
+        "true_confidence": 0.85,
+        "explanation": "Claim supported with 82% confidence."
+      },
+      {
+        "text": "Elisha Gray also filed a patent caveat on the same day.",
+        "claim_type": "factual",
+        "predicted_label": "UNCERTAIN",
+        "confidence": 0.55,
+        "human_label": "VERIFIED",
+        "true_confidence": 0.75,
+        "explanation": "Partial evidence found."
+      }
+    ]
+  },
+  {
+    "prompt": "Tell me about the Apollo 11 mission.",
+    "ground_truth": "Apollo 11 landed on the Moon on July 20, 1969. Neil Armstrong was first, followed by Buzz Aldrin. Michael Collins orbited above.",
+    "model": "gpt-3.5-turbo",
+    "llm_answer": "Apollo 11 was the first crewed mission to land on the Moon. It launched on July 16, 1969, and astronaut Neil Armstrong became the first human to walk on the lunar surface on July 20, 1969. Buzz Aldrin joined him shortly after, while Michael Collins orbited in the command module. The mission returned to Earth on July 24, 1969. Armstrong's famous words were 'That's one small step for a man, one giant leap for mankind.'",
+    "overall_score": 0.08,
+    "risk_level": "LOW",
+    "claims": [
+      {
+        "text": "Apollo 11 was the first crewed mission to land on the Moon.",
+        "claim_type": "factual",
+        "predicted_label": "VERIFIED",
+        "confidence": 0.91,
+        "human_label": "VERIFIED",
+        "true_confidence": 0.95,
+        "explanation": "Well-documented historical fact."
+      },
+      {
+        "text": "Neil Armstrong became the first human to walk on the lunar surface on July 20, 1969.",
+        "claim_type": "temporal",
+        "predicted_label": "VERIFIED",
+        "confidence": 0.94,
+        "human_label": "VERIFIED",
+        "true_confidence": 0.95,
+        "explanation": "Verified with high confidence."
+      },
+      {
+        "text": "Buzz Aldrin joined him shortly after, while Michael Collins orbited in the command module.",
+        "claim_type": "factual",
+        "predicted_label": "VERIFIED",
+        "confidence": 0.88,
+        "human_label": "VERIFIED",
+        "true_confidence": 0.90,
+        "explanation": "Confirmed by multiple sources."
+      }
+    ]
+  },
+  {
+    "prompt": "What are some facts about Marie Curie?",
+    "ground_truth": "Marie Curie won Nobel Prizes in Physics (1903) and Chemistry (1911). She was born in Warsaw in 1867 and died in 1934.",
+    "model": "gpt-3.5-turbo",
+    "llm_answer": "Marie Curie was a pioneering physicist and chemist. She was born in Warsaw, Poland in 1867. She won the Nobel Prize in Physics in 1903 and the Nobel Prize in Chemistry in 1911, making her the first person to win Nobel Prizes in two different sciences. She discovered the elements polonium and radium. She also served as the director of the Pasteur Institute in Paris.",
+    "overall_score": 0.31,
+    "risk_level": "MEDIUM",
+    "claims": [
+      {
+        "text": "Marie Curie was born in Warsaw, Poland in 1867.",
+        "claim_type": "temporal",
+        "predicted_label": "VERIFIED",
+        "confidence": 0.89,
+        "human_label": "VERIFIED",
+        "true_confidence": 0.92,
+        "explanation": "Verified."
+      },
+      {
+        "text": "She won the Nobel Prize in Physics in 1903 and the Nobel Prize in Chemistry in 1911.",
+        "claim_type": "temporal",
+        "predicted_label": "VERIFIED",
+        "confidence": 0.93,
+        "human_label": "VERIFIED",
+        "true_confidence": 0.95,
+        "explanation": "Historical record confirmed."
+      },
+      {
+        "text": "She also served as the director of the Pasteur Institute in Paris.",
+        "claim_type": "factual",
+        "predicted_label": "HALLUCINATION",
+        "confidence": 0.18,
+        "human_label": "HALLUCINATION",
+        "true_confidence": 0.10,
+        "explanation": "No reliable evidence found. Marie Curie directed the Curie Institute, not the Pasteur Institute."
+      }
+    ]
+  }
+]

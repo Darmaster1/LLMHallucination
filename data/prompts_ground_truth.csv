@@ -1,0 +1,41 @@
+prompt,ground_truth,category,difficulty
+"Who invented the telephone?","Alexander Graham Bell is credited with inventing the telephone in 1876",historical_fact,easy
+"What is the capital of France?","The capital of France is Paris",geography,easy
+"When did World War II end?","World War II ended in 1945 with Germany surrendering in May and Japan in September",historical_fact,easy
+"Who wrote the play Hamlet?","William Shakespeare wrote Hamlet around 1600-1601",literature,easy
+"What is the speed of light?","The speed of light in a vacuum is approximately 299,792,458 metres per second",science,easy
+"Who was the first person to walk on the Moon?","Neil Armstrong was the first person to walk on the Moon on July 20 1969 during Apollo 11",space,easy
+"What year did the Berlin Wall fall?","The Berlin Wall fell on November 9 1989",historical_fact,easy
+"Who painted the Mona Lisa?","Leonardo da Vinci painted the Mona Lisa between approximately 1503 and 1519",art,easy
+"What is the largest planet in the Solar System?","Jupiter is the largest planet in the Solar System",astronomy,easy
+"Who discovered penicillin?","Alexander Fleming discovered penicillin in 1928",science,easy
+"What is the chemical formula for water?","The chemical formula for water is H2O consisting of two hydrogen atoms and one oxygen atom",chemistry,easy
+"When was the Eiffel Tower built?","The Eiffel Tower was built between 1887 and 1889 designed by Gustave Eiffel for the 1889 World Fair",architecture,medium
+"Who founded Microsoft?","Microsoft was founded by Bill Gates and Paul Allen on April 4 1975",technology,easy
+"What is the longest river in the world?","The Nile River in Africa is traditionally considered the longest river at approximately 6650 km though the Amazon is sometimes cited",geography,medium
+"Who wrote 1984?","George Orwell wrote the novel Nineteen Eighty-Four published in 1949",literature,easy
+"What is the atomic number of gold?","The atomic number of gold is 79",chemistry,medium
+"When did the first iPhone launch?","Apple launched the first iPhone on June 29 2007",technology,easy
+"Who was Albert Einstein?","Albert Einstein was a German-born theoretical physicist known for developing the theory of relativity born in 1879 died in 1955",science,easy
+"What currency does Japan use?","Japan uses the Japanese Yen (JPY) as its official currency",economics,easy
+"How many bones are in the human body?","An adult human body has 206 bones",biology,easy
+"Who is the CEO of Tesla?","Elon Musk is the CEO of Tesla Inc",technology,medium
+"What year was Google founded?","Google was founded on September 4 1998 by Larry Page and Sergey Brin",technology,easy
+"What is the boiling point of water?","Water boils at 100 degrees Celsius (212 Fahrenheit) at standard atmospheric pressure (1 atm)",chemistry,easy
+"Who wrote the Harry Potter series?","J.K. Rowling wrote the Harry Potter series of seven novels published between 1997 and 2007",literature,easy
+"What is the population of China approximately?","China has a population of approximately 1.4 billion people making it the most populous country in the world",geography,medium
+"Who developed the theory of evolution?","Charles Darwin developed the theory of evolution by natural selection published in On the Origin of Species in 1859",science,easy
+"When was the United Nations founded?","The United Nations was founded on October 24 1945 after World War II",politics,easy
+"What is the Pythagorean theorem?","The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides: a^2 + b^2 = c^2",mathematics,easy
+"Who discovered America?","Christopher Columbus reached the Americas in 1492 though indigenous peoples already inhabited the continent and Norse explorer Leif Erikson reached North America around 1000 CE",historical_fact,hard
+"What is DNA?","DNA (deoxyribonucleic acid) is a double-helix molecule that carries genetic instructions for the development functioning growth and reproduction of all living organisms",biology,medium
+"When was the Roman Empire founded?","Rome is traditionally said to have been founded in 753 BC with the Roman Republic forming in 509 BC and the Roman Empire beginning under Augustus around 27 BC",historical_fact,hard
+"Who invented the light bulb?","Thomas Edison is credited with developing a practical incandescent light bulb in 1879 though Humphry Davy created the first electric arc lamp in 1802",science,medium
+"What is quantum mechanics?","Quantum mechanics is a fundamental theory in physics that describes nature at the smallest scales of atoms and subatomic particles developed in the early 20th century",science,hard
+"Who wrote the Communist Manifesto?","Karl Marx and Friedrich Engels co-wrote The Communist Manifesto published in 1848",politics,easy
+"What is the GDP of the United States?","The United States GDP is approximately 25-27 trillion USD making it the largest economy in the world",economics,medium
+"When did humans first land on Mars?","As of 2024 no crewed mission has landed on Mars. Only robotic spacecraft have landed there including NASA's Curiosity and Perseverance rovers",space,medium
+"Who invented the World Wide Web?","Tim Berners-Lee invented the World Wide Web in 1989 while working at CERN",technology,easy
+"What is the Higgs boson?","The Higgs boson is an elementary particle in the Standard Model of particle physics discovered in 2012 at CERN's Large Hadron Collider",science,hard
+"How many continents are there?","There are 7 continents: Africa Asia Antarctica Australia Europe North America and South America",geography,easy
+"Who is the author of the Iliad?","The Iliad is attributed to the ancient Greek poet Homer who is thought to have lived in the 8th century BC",literature,medium
